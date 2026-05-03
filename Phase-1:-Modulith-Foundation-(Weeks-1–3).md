@@ -15,6 +15,8 @@
 * Domain events defined.
 * GitHub repo with good README + architecture diagram (C4 or Draw.io).
 
-Free Tools: VS Code + Extension Pack for Java, Supabase, Testcontainers.
-Estimated Effort: 60–80 hours.
-Milestone Demo: Place orders → see matching & portfolio update.
+**Free Tools:** VS Code + Extension Pack for Java, Supabase, Testcontainers.
+
+**Estimated Effort:** 60–80 hours.
+
+**Milestone Demo:** Place orders → see matching & portfolio update.
